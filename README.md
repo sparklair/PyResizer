@@ -16,7 +16,9 @@
 Установите зависимость:
 ```bash
 pip install pillow
+```
 
 ## Пример запуска:
 ```bash
-python resize_image.py image.jpg 1920 1080
+python3 resizer.py image.jpg 1920 1080
+```
